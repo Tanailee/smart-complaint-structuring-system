@@ -1,0 +1,25 @@
+SMART COMPLAINT STRUCTURING SYSTEM
+Shared-Folder Launch Package
+
+How to use
+1. Copy the whole "SmartComplaintStructuringSystem" folder from "dist" into your shared folder.
+2. Users open that shared folder.
+3. Double-click "Launch Smart Complaint.bat" or "SmartComplaintStructuringSystem.exe".
+4. The app opens in the user's browser on that user's own PC at:
+   http://127.0.0.1:8501
+
+If the browser does not open
+- Open this URL manually:
+  http://127.0.0.1:8501
+- If the app says port 8501 is already in use, close the other local app using that port and launch again.
+
+How access works
+- Approved users are stored in: config\approved_users.json
+- Access requests are stored in: config\access_requests.json
+- Login sessions stay local on each user's PC in:
+  %LOCALAPPDATA%\SmartComplaintStructuringSystem\auth_sessions.json
+
+Important
+- Keep the full folder together. Do not move the EXE out by itself.
+- Users need read/write access to the shared folder's "config" files.
+- If the shared folder blocks direct EXE launch, copy the whole folder to the local PC and run it there.
